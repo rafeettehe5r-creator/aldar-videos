@@ -1,69 +1,80 @@
 [
-  {
-    "date": "2026-12-14",
-    "product_id": 1529946672,
-    "name": "بطانية فرو ناعمة",
-    "file": "videos/2026-12-14-blanket-1529946672.mp4",
-    "instagram_media_id": "18136543910488740",
-    "buffer_tiktok_post_id": "6b2027e7f49b96f5a76f4898",
-    "tiktok_status": "sent",
-    "tiktok_url": "https://tiktok.com/@aldar.store12/video/7719213686031846676"
-  },
-  {
-    "date": "2026-12-15",
-    "product_id": 1631369723,
-    "name": "كوب حراري بشاشة حرارة",
-    "file": "videos/2026-12-15-1631369723.mp4",
-    "voice": "أحمد",
-    "instagram_media_id": "18022867931745826",
-    "buffer_tiktok_post_id": "6b217d6e1ff9acfe893aeb81",
-    "tiktok_status": "sent",
-    "tiktok_url": "https://tiktok.com/@aldar.store12/video/7719589158267669761"
-  },
-  {
-    "date": "2026-12-16",
-    "product_id": 1609127533,
-    "name": "شرشف فرو صناعي ناعم",
-    "file": "videos/2026-12-16-1609127533.mp4",
-    "voice": "مها",
-    "instagram_media_id": "18134872708796624",
-    "buffer_tiktok_post_id": "6b22ced521b7f825415bdeb5",
-    "tiktok_status": "sent",
-    "tiktok_url": "https://tiktok.com/@aldar.store12/video/7719961143208332596"
-  },
-  {
-    "date": "2026-12-17",
-    "product_id": 277409426,
-    "name": "ترمس حراري لتر بمقبض خشبي",
-    "file": "videos/2026-12-18-277409426.mp4",
-    "voice": "أحمد",
-    "instagram_media_id": "18122674337103529",
-    "buffer_tiktok_post_id": "6b251cea170ef80f0f1c6a9f",
-    "tiktok_status": "sent",
-    "tiktok_url": "https://tiktok.com/@aldar.store12/video/7720608912348597525",
-    "posted_on": "2026-12-18",
-    "note": "catch-up for 2026-12-17 (missed day), posted on 2026-12-18 at owner request"
-  },
-  {
-    "date": "2026-12-18",
-    "product_id": 1376432123,
-    "name": "بطانية تدفئة كهربائية 30*60 سم",
-    "file": "videos/2026-12-18-1376432123.mp4",
-    "voice": "مها",
-    "instagram_media_id": "17922278322262552",
-    "buffer_tiktok_post_id": "6b258c23e7c97fdf6b2f2877",
-    "tiktok_status": "sent",
-    "tiktok_url": "https://tiktok.com/@aldar.store12/video/7720731177094614292"
-  },
-  {
-    "date": "2026-12-19",
-    "product_id": 160372742,
-    "name": "سجادة ألغاز فوم دافئة",
-    "file": "videos/2026-12-19-160372742.mp4",
-    "voice": "أحمد",
-    "instagram_media_id": "18144801823634413",
-    "buffer_tiktok_post_id": "6b26c3b7ba690c34a1ebdbb0",
-    "tiktok_status": "sent",
-    "tiktok_url": "https://tiktok.com/@aldar.store12/video/7721073817216519445"
-  }
+ {
+  "date": "2026-12-14",
+  "product_id": 1529946672,
+  "name": "بطانية فرو ناعمة",
+  "file": "videos/2026-12-14-blanket-1529946672.mp4",
+  "instagram_media_id": "18136543910488740",
+  "buffer_tiktok_post_id": "6b2027e7f49b96f5a76f4898",
+  "tiktok_status": "sent",
+  "tiktok_url": "https://tiktok.com/@aldar.store12/video/7719213686031846676"
+ },
+ {
+  "date": "2026-12-15",
+  "product_id": 1631369723,
+  "name": "كوب حراري بشاشة حرارة",
+  "file": "videos/2026-12-15-1631369723.mp4",
+  "voice": "أحمد",
+  "instagram_media_id": "18022867931745826",
+  "buffer_tiktok_post_id": "6b217d6e1ff9acfe893aeb81",
+  "tiktok_status": "sent",
+  "tiktok_url": "https://tiktok.com/@aldar.store12/video/7719589158267669761"
+ },
+ {
+  "date": "2026-12-16",
+  "product_id": 1609127533,
+  "name": "شرشف فرو صناعي ناعم",
+  "file": "videos/2026-12-16-1609127533.mp4",
+  "voice": "مها",
+  "instagram_media_id": "18134872708796624",
+  "buffer_tiktok_post_id": "6b22ced521b7f825415bdeb5",
+  "tiktok_status": "sent",
+  "tiktok_url": "https://tiktok.com/@aldar.store12/video/7719961143208332596"
+ },
+ {
+  "date": "2026-12-17",
+  "product_id": 277409426,
+  "name": "ترمس حراري لتر بمقبض خشبي",
+  "file": "videos/2026-12-18-277409426.mp4",
+  "voice": "أحمد",
+  "instagram_media_id": "18122674337103529",
+  "buffer_tiktok_post_id": "6b251cea170ef80f0f1c6a9f",
+  "tiktok_status": "sent",
+  "tiktok_url": "https://tiktok.com/@aldar.store12/video/7720608912348597525",
+  "posted_on": "2026-12-18",
+  "note": "catch-up for 2026-12-17 (missed day), posted on 2026-12-18 at owner request"
+ },
+ {
+  "date": "2026-12-18",
+  "product_id": 1376432123,
+  "name": "بطانية تدفئة كهربائية 30*60 سم",
+  "file": "videos/2026-12-18-1376432123.mp4",
+  "voice": "مها",
+  "instagram_media_id": "17922278322262552",
+  "buffer_tiktok_post_id": "6b258c23e7c97fdf6b2f2877",
+  "tiktok_status": "sent",
+  "tiktok_url": "https://tiktok.com/@aldar.store12/video/7720731177094614292"
+ },
+ {
+  "date": "2026-12-19",
+  "product_id": 160372742,
+  "name": "سجادة ألغاز فوم دافئة",
+  "file": "videos/2026-12-19-160372742.mp4",
+  "voice": "أحمد",
+  "instagram_media_id": "18144801823634413",
+  "buffer_tiktok_post_id": "6b26c3b7ba690c34a1ebdbb0",
+  "tiktok_status": "sent",
+  "tiktok_url": "https://tiktok.com/@aldar.store12/video/7721073817216519445"
+ },
+ {
+  "date": "2026-12-20",
+  "product_id": 94603644,
+  "name": "كوب سيراميك لصهر الشوكولاتة",
+  "file": "videos/2026-12-20-94603644.mp4",
+  "voice": "مها",
+  "instagram_media_id": "18145690657626831",
+  "buffer_tiktok_post_id": "6b28159b78d95f3ab205cefb",
+  "tiktok_status": "sent",
+  "tiktok_url": "https://tiktok.com/@aldar.store12/video/7721445275356679445"
+ }
 ]
