@@ -78,5 +78,16 @@
   "tiktok_url": "https://tiktok.com/@aldar.store12/video/7721445275356679445",
   "note": "owner asked to delete this post on 2026-12-20 (product should be removed); Instagram/TikTok APIs can't delete it, owner deletes manually; do not post this product again",
   "deleted_requested": true
+ },
+ {
+  "date": "2026-12-21",
+  "product_id": 1047163170,
+  "name": "بطانية فلانيلا دافئة وفائقة النعومة",
+  "file": "videos/2026-12-21-1047163170.mp4",
+  "voice": "أحمد",
+  "instagram_media_id": "17967037017000773",
+  "buffer_tiktok_post_id": "6b296689bed1ad5fc9f718fd",
+  "tiktok_status": "sent",
+  "tiktok_url": "https://tiktok.com/@aldar.store12/video/7721815768723246342"
  }
 ]
