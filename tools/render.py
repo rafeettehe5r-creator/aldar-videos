@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
 """Render a vertical 1080x1920 product video in the ALDAR (الدار) style.
 
+Product colour rule (owner, 2026-12-23: the colour must never differ from the real product):
+  before rendering run tools/colorlock.py photos <option photo> <other photos of the SAME colour>;
+  leave out (or colorlock.py match) any photo marked BAD, then run colorlock.py check on the
+  finished video. Never publish a video with a BAD shot. Photos of other colour options are fine
+  only with their own colour name on screen.
+
 Usage:
   render.py spec.json out.mp4                 -> full video (with audio if spec has "audio")
   render.py spec.json out --stills 1.5,4.0    -> JPEG stills at those seconds, for checking
