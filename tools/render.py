@@ -178,7 +178,9 @@ def main():
     if spec.get('audio'):
         cmd += ['-itsoffset', str(spec.get('audio_offset', 0.3)), '-i', spec['audio'],
                 '-map', '0:v', '-map', '1:a', '-c:a', 'aac', '-b:a', '160k', '-af', 'apad', '-shortest']
-    cmd += ['-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-pix_fmt', 'yuv420p',
+    # HD players read untagged video as BT.709: convert and tag it, otherwise product colours shift
+    cmd += ['-vf', 'scale=out_color_matrix=bt709:out_range=tv', '-colorspace', 'bt709', '-color_primaries', 'bt709',
+            '-color_trc', 'bt709', '-color_range', 'tv', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-pix_fmt', 'yuv420p',
             '-movflags', '+faststart', '-t', str(total), tmp]
     pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for i in range(n):
