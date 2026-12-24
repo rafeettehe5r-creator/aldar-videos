@@ -16,7 +16,7 @@ spec.json:
  "duration": 17.2,
  "audio": "/path/vo.wav", "audio_offset": 0.3,
  "scenes": [
-   {"start": 0.0, "img": "a.jpg", "head": "...", "sub": "...", "zoom": [1.0, 1.1]},
+   {"start": 0.0, "img": "a.jpg", "head": "...", "sub": "...", "zoom": [1.0, 1.1], "label": "رمادي"},
    {"start": 9.0, "grid": ["a.jpg","b.jpg","c.jpg","d.jpg"], "labels": ["أبيض","أزرق","رمادي","بني"],
     "head": "...", "sub": "...", "badge": "تبدأ من 96 ر.س", "badge_at": 10.5},
    {"start": 14.0, "kind": "end", "pre": "اطلبها الحين", "name": "...", "price": "تبدأ من 96 ر.س"}
@@ -129,6 +129,17 @@ def badge(text):
     return a[:, :, 2::-1].copy(), a[:, :, 3:4].astype(np.float32) / 255.0
 
 
+def pill(text):
+    """colour-name tag for a single-photo scene (optional "label"), same style as the grid labels"""
+    f = font(FONT_B, 46)
+    tw = int(ImageDraw.Draw(Image.new('RGB', (10, 10))).textlength(text, font=f, direction='rtl')) + 52
+    im = Image.new('RGBA', (tw, 76), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((0, 0, tw - 1, 75), 38, fill=GREEN + (235,))
+    rtext(d, (tw // 2, 40), text, f, LIGHT)
+    a = np.array(im)
+    return a[:, :, 2::-1].copy(), a[:, :, 3:4].astype(np.float32) / 255.0
+
+
 def main():
     spec = json.load(open(sys.argv[1])); out = sys.argv[2]
     stills = [float(x) for x in sys.argv[4].split(',')] if len(sys.argv) > 4 and sys.argv[3] == '--stills' else None
@@ -137,6 +148,7 @@ def main():
         sc['end'] = scenes[k + 1]['start'] if k + 1 < len(scenes) else total
         sc['bg'], sc['photo'] = scene_static(sc)
         if sc.get('badge'): sc['badge_img'] = badge(sc['badge'])
+        if sc.get('label'): sc['label_img'] = pill(sc['label'])
     mask = np.zeros((BOX, BOX), np.uint8)
     cv2.rectangle(mask, (0, 0), (BOX - 1, BOX - 1), 255, -1)
     r = 36
@@ -157,6 +169,10 @@ def main():
         M = np.float32([[s, 0, BOX / 2 - s * cx], [0, s, BOX / 2 - s * cy]])
         crop = cv2.warpAffine(p, M, (BOX, BOX), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
         cv2.copyTo(crop, mask, fr[BY:BY + BOX, BX:BX + BOX])
+        if sc.get('label_img'):
+            limg, la = sc['label_img']; lh, lw = limg.shape[:2]; x = BX + BOX - lw - 30; y = BY + 30
+            reg = fr[y:y + lh, x:x + lw].astype(np.float32)
+            fr[y:y + lh, x:x + lw] = (limg * la + reg * (1 - la)).astype(np.uint8)
         if sc.get('badge_img') and t >= sc.get('badge_at', sc['start']):
             bimg, ba = sc['badge_img']; bh, bw = bimg.shape[:2]
             k = min(1.0, (t - sc.get('badge_at', sc['start'])) / 0.25)
