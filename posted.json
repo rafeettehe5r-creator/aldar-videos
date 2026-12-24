@@ -112,5 +112,17 @@
   "tiktok_status": "sent",
   "tiktok_url": "https://tiktok.com/@aldar.store12/video/7722452405912194325",
   "note": "extra ad outside the daily video; no date field on purpose"
+ },
+ {
+  "date": "2026-12-24",
+  "product_id": 144786425,
+  "name": "غطاء وسادة فرو ناعم 48x74 سم (2 قطعة)",
+  "file": "videos/2026-12-24-144786425.mp4",
+  "voice": "مها",
+  "search_phrase": "غطاء مخدة فرو",
+  "instagram_media_id": "18130027582935282",
+  "buffer_tiktok_post_id": "6b2d5c8b9b795f9a8db5b781",
+  "tiktok_status": "sent",
+  "tiktok_url": "https://tiktok.com/@aldar.store12/video/7722930697555528966"
  }
 ]
