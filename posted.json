@@ -212,5 +212,18 @@
   "tiktok_status": "sent",
   "tiktok_url": "https://tiktok.com/@aldar.store12/video/7725527940502473985",
   "note": "black product (colorlock: no hue, checked by eye); price from the only variant (38.82, product-level 38.69); photos with seller watermark or brand print skipped (raugee photo, support-cups photo, 3-stage photo); faint watermark painted out on the white cup (not the product) in the 55C photo; header/size labels cropped out"
+ },
+ {
+  "date": "2027-01-01",
+  "product_id": 499473126,
+  "name": "كوب قهوة من السيراميك المرقط",
+  "file": "videos/2027-01-01-499473126.mp4",
+  "voice": "مها",
+  "search_phrase": "كوب قهوة سيراميك",
+  "instagram_media_id": "18107123741433296",
+  "buffer_tiktok_post_id": "6b37e8f15491fab35045810a",
+  "tiktok_status": "sent",
+  "tiktok_url": "https://tiktok.com/@aldar.store12/video/7725899778483080500",
+  "note": "150ml, 4 colours, price from 46 (beige/dark blue). Size-label photos: cup cut out onto plain white canvas (labels left out, product untouched); iced-latte and pour photos skipped; faint marks on a background book painted out. colorlock: dark blue matched in stack and latte photos (dE 0.7-3.0, video check all OK); pink/white/beige have no hue, compared by Lab patch: video vs source dE <=1.2, beige lifestyle shots darker from lighting (same chroma)"
  }
 ]
